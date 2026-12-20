@@ -25,6 +25,9 @@ An interactive Coffee Shop Sales Dashboard developed using Microsoft Power BI to
 - Developed an interactive business intelligence dashboard.
 - Improved dashboard design skills.
 
+## Dashboard Preview
+Screenshot 2026-12-20 191616.png
+
 ## Author
 Sahil Showkatali Shaha
 
